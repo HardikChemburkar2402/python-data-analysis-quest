@@ -1,0 +1,17 @@
+user_id,signup_ts,channel,is_internal,tracking_consent
+W01,2026-11-10 08:00,search,False,yes
+W02,2026-11-10 09:30,social,False,yes
+W03,2026-11-10 12:00,email,False,yes
+W04,2026-11-11 07:00,social,False,no
+W05,2026-11-11 10:00,search,True,yes
+W06,2026-11-11 15:00,email,False,yes
+W07,2026-11-12 09:00,search,False,yes
+W08,2026-11-12 11:00,social,False,yes
+W09,2026-11-12 14:00,email,False,yes
+W10,2026-11-13 10:00,search,False,yes
+W11,2026-11-13 16:00,social,False,no
+W12,2026-11-14 09:00,search,False,yes
+W13,2026-11-15 10:00,email,False,yes
+W14,2026-11-16 11:00,social,False,yes
+W15,2026-11-09 20:00,search,False,yes
+W16,2026-11-12 18:00,search,False,yes

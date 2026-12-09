@@ -1,0 +1,7 @@
+order_id,order_date,customer_id,status
+Q201,2026-11-09,K1,completed
+Q202,2026-11-09,K2,completed
+Q203,2026-11-10,K3,completed
+Q204,2026-11-11,K1,cancelled
+Q205,2026-11-12,K4,completed
+Q206,2026-11-13,K5,completed

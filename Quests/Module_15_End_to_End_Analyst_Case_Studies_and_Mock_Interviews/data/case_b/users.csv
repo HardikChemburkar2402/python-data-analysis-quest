@@ -1,0 +1,26 @@
+user_id,signup_ts,channel,is_internal,tracking_consent
+U01,2026-11-01 09:10,organic,False,yes
+U02,2026-11-01 11:30,ads,False,yes
+U03,2026-11-01 18:00,referral,False,yes
+U04,2026-11-02 08:00,ads,False,yes
+U05,2026-11-02 10:00,organic,False,yes
+U06,2026-11-02 12:00,referral,False,yes
+U07,2026-11-02 20:00,ads,True,yes
+U08,2026-11-03 09:00,organic,False,no
+U09,2026-11-03 14:00,ads,False,yes
+U10,2026-11-03 16:00,referral,False,yes
+U11,2026-11-04 10:00,organic,False,yes
+U12,2026-11-04 13:00,ads,False,no
+U13,2026-11-04 15:00,ads,False,yes
+U14,2026-11-05 09:00,organic,False,yes
+U15,2026-11-05 11:00,referral,False,yes
+U16,2026-11-05 18:00,ads,False,yes
+U17,2026-11-05 23:30,organic,False,no
+U18,2026-11-06 08:00,referral,False,yes
+U19,2026-11-06 12:00,ads,False,yes
+U20,2026-11-07 10:00,organic,False,yes
+U21,2026-10-31 22:00,ads,False,yes
+U22,2026-11-08 09:00,organic,False,yes
+U23,2026-11-01 15:00,ads,True,yes
+U24,2026-11-03 19:00,ads,False,yes
+U25,2026-11-04 20:00,referral,False,yes

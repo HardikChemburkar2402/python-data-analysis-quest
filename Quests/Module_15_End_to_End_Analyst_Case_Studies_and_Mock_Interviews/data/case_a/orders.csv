@@ -1,0 +1,9 @@
+order_id,order_date,customer_id,status
+O1001,2026-11-02,C11,completed
+O1002,2026-11-02,C12,completed
+O1003,2026-11-03,C13,cancelled
+O1004,2026-11-03,C11,completed
+O1005,2026-11-04,C14,completed
+O1006,2026-11-05,C15,completed
+O1007,2026-11-06,C16,completed
+O1008,2026-11-07,C12,completed

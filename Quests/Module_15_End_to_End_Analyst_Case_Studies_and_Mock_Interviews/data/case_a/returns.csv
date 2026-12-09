@@ -1,0 +1,4 @@
+return_id,line_id,return_date,qty_returned,refund_paise
+R01,L03,2026-11-06,1,129900
+R02,L02,2026-11-07,1,26955
+R03,L13,2026-11-08,1,29950
